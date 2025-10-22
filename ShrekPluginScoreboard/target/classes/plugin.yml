@@ -1,0 +1,5 @@
+name: ShrekPluginScoreboard
+main: com.thanthal.ShrekPluginScoreboard
+version: 1.0
+api-version: 1.21
+softdepend: [Vault]
